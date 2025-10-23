@@ -1,0 +1,15 @@
+# Node / Frontend
+frontend/node_modules
+frontend/dist
+# Python
+backend/.venv
+__pycache__/
+*.pyc
+# Build artifacts
+backend/build
+backend/python-api/app/*.so
+backend/python-api/app/*.pyd
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
